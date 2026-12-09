@@ -1,0 +1,381 @@
+fixture_id,date,round,status,home_team_id,home_team_name,away_team_id,away_team_name,home_goals,away_goals
+1208494,2024-08-15 17:00:00+00:00,Regular Season - 1,FT,531,Athletic Club,546,Getafe,1,1
+1208495,2024-08-15 19:30:00+00:00,Regular Season - 1,FT,543,Real Betis,547,Girona,1,1
+1208501,2024-08-16 17:00:00+00:00,Regular Season - 1,FT,538,Celta Vigo,542,Alaves,2,1
+1208497,2024-08-16 19:30:00+00:00,Regular Season - 1,FT,534,Las Palmas,536,Sevilla,2,2
+1208502,2024-08-17 17:00:00+00:00,Regular Season - 1,FT,727,Osasuna,537,Leganes,1,1
+1208499,2024-08-17 19:30:00+00:00,Regular Season - 1,FT,532,Valencia,529,Barcelona,1,2
+1208500,2024-08-18 17:00:00+00:00,Regular Season - 1,FT,548,Real Sociedad,728,Rayo Vallecano,1,2
+1208496,2024-08-18 19:30:00+00:00,Regular Season - 1,FT,798,Mallorca,541,Real Madrid,1,1
+1212910,2024-08-19 17:00:00+00:00,Regular Season - 1,FT,720,Valladolid,540,Espanyol,1,0
+1208498,2024-08-19 19:30:00+00:00,Regular Season - 1,FT,533,Villarreal,530,Atletico Madrid,2,2
+1208504,2024-08-23 17:00:00+00:00,Regular Season - 2,FT,538,Celta Vigo,532,Valencia,3,1
+1208507,2024-08-23 19:30:00+00:00,Regular Season - 2,FT,536,Sevilla,533,Villarreal,1,2
+1208511,2024-08-24 15:00:00+00:00,Regular Season - 2,FT,727,Osasuna,798,Mallorca,1,0
+1208510,2024-08-24 17:00:00+00:00,Regular Season - 2,FT,529,Barcelona,531,Athletic Club,2,1
+1212911,2024-08-24 19:30:00+00:00,Regular Season - 2,FT,540,Espanyol,548,Real Sociedad,0,1
+1208505,2024-08-24 19:30:00+00:00,Regular Season - 2,FT,546,Getafe,728,Rayo Vallecano,0,0
+1208506,2024-08-25 15:00:00+00:00,Regular Season - 2,FT,541,Real Madrid,720,Valladolid,3,0
+1208509,2024-08-25 17:00:00+00:00,Regular Season - 2,FT,537,Leganes,534,Las Palmas,2,1
+1208508,2024-08-25 17:15:00+00:00,Regular Season - 2,FT,542,Alaves,543,Real Betis,0,0
+1208503,2024-08-25 19:30:00+00:00,Regular Season - 2,FT,530,Atletico Madrid,547,Girona,3,0
+1208518,2024-08-26 19:30:00+00:00,Regular Season - 3,FT,533,Villarreal,538,Celta Vigo,4,3
+1208515,2024-08-27 17:00:00+00:00,Regular Season - 3,FT,798,Mallorca,536,Sevilla,0,0
+1208517,2024-08-27 19:30:00+00:00,Regular Season - 3,FT,728,Rayo Vallecano,529,Barcelona,1,2
+1208512,2024-08-28 17:00:00+00:00,Regular Season - 3,FT,531,Athletic Club,532,Valencia,1,0
+1208520,2024-08-28 17:00:00+00:00,Regular Season - 3,FT,720,Valladolid,537,Leganes,0,0
+1212912,2024-08-28 19:30:00+00:00,Regular Season - 3,FT,530,Atletico Madrid,540,Espanyol,0,0
+1208519,2024-08-28 19:30:00+00:00,Regular Season - 3,FT,548,Real Sociedad,542,Alaves,1,2
+1208514,2024-08-29 17:00:00+00:00,Regular Season - 3,FT,547,Girona,727,Osasuna,4,0
+1208516,2024-08-29 19:30:00+00:00,Regular Season - 3,FT,534,Las Palmas,541,Real Madrid,1,1
+1208522,2024-08-31 15:00:00+00:00,Regular Season - 4,FT,529,Barcelona,720,Valladolid,7,0
+1208521,2024-08-31 17:00:00+00:00,Regular Season - 4,FT,531,Athletic Club,530,Atletico Madrid,0,1
+1212913,2024-08-31 17:15:00+00:00,Regular Season - 4,FT,540,Espanyol,728,Rayo Vallecano,2,1
+1208524,2024-08-31 19:30:00+00:00,Regular Season - 4,FT,532,Valencia,533,Villarreal,1,1
+1208526,2024-08-31 19:30:00+00:00,Regular Season - 4,FT,537,Leganes,798,Mallorca,0,1
+1208525,2024-09-01 15:00:00+00:00,Regular Season - 4,FT,542,Alaves,534,Las Palmas,2,0
+1208528,2024-09-01 15:00:00+00:00,Regular Season - 4,FT,727,Osasuna,538,Celta Vigo,3,2
+1208529,2024-09-01 17:00:00+00:00,Regular Season - 4,FT,536,Sevilla,547,Girona,0,2
+1208523,2024-09-01 17:15:00+00:00,Regular Season - 4,FT,546,Getafe,548,Real Sociedad,0,0
+1208527,2024-09-01 19:30:00+00:00,Regular Season - 4,FT,541,Real Madrid,543,Real Betis,2,0
+1208531,2024-09-13 19:00:00+00:00,Regular Season - 5,FT,543,Real Betis,537,Leganes,2,0
+1208533,2024-09-14 12:00:00+00:00,Regular Season - 5,FT,798,Mallorca,533,Villarreal,1,2
+1212914,2024-09-14 14:15:00+00:00,Regular Season - 5,FT,540,Espanyol,542,Alaves,3,2
+1208536,2024-09-14 16:30:00+00:00,Regular Season - 5,FT,536,Sevilla,546,Getafe,1,0
+1208538,2024-09-14 19:00:00+00:00,Regular Season - 5,FT,548,Real Sociedad,541,Real Madrid,0,2
+1208532,2024-09-15 12:00:00+00:00,Regular Season - 5,FT,538,Celta Vigo,720,Valladolid,3,1
+1208535,2024-09-15 14:15:00+00:00,Regular Season - 5,FT,547,Girona,529,Barcelona,1,4
+1208534,2024-09-15 16:30:00+00:00,Regular Season - 5,FT,534,Las Palmas,531,Athletic Club,2,3
+1208530,2024-09-15 19:00:00+00:00,Regular Season - 5,FT,530,Atletico Madrid,532,Valencia,3,0
+1208537,2024-09-16 19:00:00+00:00,Regular Season - 5,FT,728,Rayo Vallecano,727,Osasuna,3,1
+1208550,2024-09-17 17:00:00+00:00,Regular Season - 7,FT,798,Mallorca,548,Real Sociedad,1,0
+1208513,2024-09-18 17:00:00+00:00,Regular Season - 3,FT,543,Real Betis,546,Getafe,2,1
+1208552,2024-09-19 17:00:00+00:00,Regular Season - 7,FT,537,Leganes,531,Athletic Club,0,2
+1208542,2024-09-20 19:00:00+00:00,Regular Season - 6,FT,542,Alaves,536,Sevilla,2,1
+1208546,2024-09-21 12:00:00+00:00,Regular Season - 6,FT,720,Valladolid,548,Real Sociedad,0,0
+1208547,2024-09-21 14:15:00+00:00,Regular Season - 6,FT,727,Osasuna,534,Las Palmas,2,1
+1208545,2024-09-21 16:30:00+00:00,Regular Season - 6,FT,532,Valencia,547,Girona,2,0
+1212915,2024-09-21 19:00:00+00:00,Regular Season - 6,FT,541,Real Madrid,540,Espanyol,4,1
+1208541,2024-09-22 12:00:00+00:00,Regular Season - 6,FT,546,Getafe,537,Leganes,1,1
+1208539,2024-09-22 14:15:00+00:00,Regular Season - 6,FT,531,Athletic Club,538,Celta Vigo,3,1
+1208544,2024-09-22 16:30:00+00:00,Regular Season - 6,FT,533,Villarreal,529,Barcelona,1,5
+1208543,2024-09-22 19:00:00+00:00,Regular Season - 6,FT,728,Rayo Vallecano,530,Atletico Madrid,1,1
+1208540,2024-09-23 19:00:00+00:00,Regular Season - 6,FT,543,Real Betis,798,Mallorca,1,2
+1208555,2024-09-24 17:00:00+00:00,Regular Season - 7,FT,532,Valencia,727,Osasuna,0,0
+1208551,2024-09-24 17:00:00+00:00,Regular Season - 7,FT,536,Sevilla,720,Valladolid,2,1
+1208556,2024-09-24 19:00:00+00:00,Regular Season - 7,FT,541,Real Madrid,542,Alaves,3,2
+1208549,2024-09-25 17:00:00+00:00,Regular Season - 7,FT,547,Girona,728,Rayo Vallecano,0,0
+1208548,2024-09-25 19:00:00+00:00,Regular Season - 7,FT,529,Barcelona,546,Getafe,1,0
+1208554,2024-09-26 17:00:00+00:00,Regular Season - 7,FT,534,Las Palmas,543,Real Betis,1,1
+1212916,2024-09-26 17:00:00+00:00,Regular Season - 7,FT,540,Espanyol,533,Villarreal,1,2
+1208553,2024-09-26 19:00:00+00:00,Regular Season - 7,FT,538,Celta Vigo,530,Atletico Madrid,0,1
+1208562,2024-09-27 19:00:00+00:00,Regular Season - 8,FT,720,Valladolid,798,Mallorca,1,2
+1208564,2024-09-28 12:00:00+00:00,Regular Season - 8,FT,546,Getafe,542,Alaves,2,0
+1208565,2024-09-28 14:15:00+00:00,Regular Season - 8,FT,728,Rayo Vallecano,537,Leganes,1,1
+1208560,2024-09-28 16:30:00+00:00,Regular Season - 8,FT,548,Real Sociedad,532,Valencia,3,0
+1208561,2024-09-28 19:00:00+00:00,Regular Season - 8,FT,727,Osasuna,529,Barcelona,4,2
+1208559,2024-09-29 12:00:00+00:00,Regular Season - 8,FT,538,Celta Vigo,547,Girona,1,1
+1208557,2024-09-29 14:15:00+00:00,Regular Season - 8,FT,531,Athletic Club,536,Sevilla,1,1
+1212917,2024-09-29 16:30:00+00:00,Regular Season - 8,FT,543,Real Betis,540,Espanyol,1,0
+1208558,2024-09-29 19:00:00+00:00,Regular Season - 8,FT,530,Atletico Madrid,541,Real Madrid,1,1
+1208563,2024-09-30 19:00:00+00:00,Regular Season - 8,FT,533,Villarreal,534,Las Palmas,3,1
+1208569,2024-10-04 19:00:00+00:00,Regular Season - 9,FT,537,Leganes,532,Valencia,0,0
+1212918,2024-10-05 12:00:00+00:00,Regular Season - 9,FT,540,Espanyol,798,Mallorca,2,1
+1208566,2024-10-05 14:15:00+00:00,Regular Season - 9,FT,546,Getafe,727,Osasuna,1,1
+1208573,2024-10-05 16:30:00+00:00,Regular Season - 9,FT,534,Las Palmas,538,Celta Vigo,0,1
+1208574,2024-10-05 16:30:00+00:00,Regular Season - 9,FT,720,Valladolid,728,Rayo Vallecano,1,2
+1208567,2024-10-05 19:00:00+00:00,Regular Season - 9,FT,541,Real Madrid,533,Villarreal,2,0
+1208570,2024-10-06 12:00:00+00:00,Regular Season - 9,FT,547,Girona,531,Athletic Club,2,1
+1208568,2024-10-06 14:15:00+00:00,Regular Season - 9,FT,542,Alaves,529,Barcelona,0,3
+1208572,2024-10-06 16:30:00+00:00,Regular Season - 9,FT,536,Sevilla,543,Real Betis,1,0
+1208571,2024-10-06 19:00:00+00:00,Regular Season - 9,FT,548,Real Sociedad,530,Atletico Madrid,1,1
+1208580,2024-10-18 19:00:00+00:00,Regular Season - 10,FT,542,Alaves,720,Valladolid,2,3
+1212919,2024-10-19 12:00:00+00:00,Regular Season - 10,FT,531,Athletic Club,540,Espanyol,4,1
+1208581,2024-10-19 14:15:00+00:00,Regular Season - 10,FT,727,Osasuna,543,Real Betis,1,2
+1208578,2024-10-19 16:30:00+00:00,Regular Season - 10,FT,547,Girona,548,Real Sociedad,0,1
+1208577,2024-10-19 19:00:00+00:00,Regular Season - 10,FT,538,Celta Vigo,541,Real Madrid,1,2
+1208579,2024-10-20 12:00:00+00:00,Regular Season - 10,FT,798,Mallorca,728,Rayo Vallecano,1,0
+1208575,2024-10-20 14:15:00+00:00,Regular Season - 10,FT,530,Atletico Madrid,537,Leganes,3,1
+1208582,2024-10-20 16:30:00+00:00,Regular Season - 10,FT,533,Villarreal,546,Getafe,1,1
+1208576,2024-10-20 19:00:00+00:00,Regular Season - 10,FT,529,Barcelona,536,Sevilla,5,1
+1208583,2024-10-21 19:00:00+00:00,Regular Season - 10,FT,532,Valencia,534,Las Palmas,2,3
+1212920,2024-10-25 19:00:00+00:00,Regular Season - 11,FT,540,Espanyol,536,Sevilla,0,2
+1208591,2024-10-26 12:00:00+00:00,Regular Season - 11,FT,720,Valladolid,533,Villarreal,1,2
+1208592,2024-10-26 14:15:00+00:00,Regular Season - 11,FT,728,Rayo Vallecano,542,Alaves,1,0
+1208589,2024-10-26 16:30:00+00:00,Regular Season - 11,FT,534,Las Palmas,547,Girona,1,0
+1208587,2024-10-26 19:00:00+00:00,Regular Season - 11,FT,541,Real Madrid,529,Barcelona,0,4
+1208588,2024-10-27 12:00:00+00:00,Regular Season - 11,FT,537,Leganes,538,Celta Vigo,3,0
+1208584,2024-10-27 14:15:00+00:00,Regular Season - 11,FT,546,Getafe,532,Valencia,1,1
+1208586,2024-10-27 16:30:00+00:00,Regular Season - 11,FT,543,Real Betis,530,Atletico Madrid,1,0
+1208590,2024-10-27 20:00:00+00:00,Regular Season - 11,FT,548,Real Sociedad,727,Osasuna,0,2
+1208585,2024-10-28 20:00:00+00:00,Regular Season - 11,FT,798,Mallorca,531,Athletic Club,0,0
+1208598,2024-11-01 20:00:00+00:00,Regular Season - 12,FT,542,Alaves,798,Mallorca,1,0
+1208597,2024-11-02 13:00:00+00:00,Regular Season - 12,FT,727,Osasuna,720,Valladolid,1,0
+1208596,2024-11-02 15:15:00+00:00,Regular Season - 12,FT,547,Girona,537,Leganes,4,3
+1208594,2024-11-03 13:00:00+00:00,Regular Season - 12,FT,530,Atletico Madrid,534,Las Palmas,2,0
+1212921,2024-11-03 15:15:00+00:00,Regular Season - 12,FT,529,Barcelona,540,Espanyol,3,1
+1208601,2024-11-03 17:30:00+00:00,Regular Season - 12,FT,536,Sevilla,548,Real Sociedad,0,2
+1208593,2024-11-03 20:00:00+00:00,Regular Season - 12,FT,531,Athletic Club,543,Real Betis,1,1
+1208595,2024-11-04 20:00:00+00:00,Regular Season - 12,FT,538,Celta Vigo,546,Getafe,1,0
+1208609,2024-11-08 20:00:00+00:00,Regular Season - 13,FT,728,Rayo Vallecano,534,Las Palmas,1,3
+1208608,2024-11-09 13:00:00+00:00,Regular Season - 13,FT,541,Real Madrid,727,Osasuna,4,0
+1208610,2024-11-09 15:15:00+00:00,Regular Season - 13,FT,533,Villarreal,542,Alaves,3,0
+1208604,2024-11-09 20:00:00+00:00,Regular Season - 13,FT,537,Leganes,536,Sevilla,1,0
+1208602,2024-11-10 13:00:00+00:00,Regular Season - 13,FT,543,Real Betis,538,Celta Vigo,2,2
+1208606,2024-11-10 15:15:00+00:00,Regular Season - 13,FT,798,Mallorca,530,Atletico Madrid,0,1
+1208603,2024-11-10 17:30:00+00:00,Regular Season - 13,FT,546,Getafe,547,Girona,0,1
+1208605,2024-11-10 17:30:00+00:00,Regular Season - 13,FT,720,Valladolid,531,Athletic Club,1,1
+1208607,2024-11-10 20:00:00+00:00,Regular Season - 13,FT,548,Real Sociedad,529,Barcelona,1,0
+1208612,2024-11-22 20:00:00+00:00,Regular Season - 14,FT,546,Getafe,720,Valladolid,2,0
+1208617,2024-11-23 13:00:00+00:00,Regular Season - 14,FT,532,Valencia,543,Real Betis,4,2
+1208619,2024-11-23 15:15:00+00:00,Regular Season - 14,FT,530,Atletico Madrid,542,Alaves,2,1
+1208614,2024-11-23 17:30:00+00:00,Regular Season - 14,FT,534,Las Palmas,798,Mallorca,2,3
+1212923,2024-11-23 17:30:00+00:00,Regular Season - 14,FT,547,Girona,540,Espanyol,4,1
+1208616,2024-11-23 20:00:00+00:00,Regular Season - 14,FT,538,Celta Vigo,529,Barcelona,2,2
+1208613,2024-11-24 13:00:00+00:00,Regular Season - 14,FT,727,Osasuna,533,Villarreal,2,2
+1208618,2024-11-24 15:15:00+00:00,Regular Season - 14,FT,536,Sevilla,728,Rayo Vallecano,1,0
+1208615,2024-11-24 17:30:00+00:00,Regular Season - 14,FT,537,Leganes,541,Real Madrid,0,3
+1208611,2024-11-24 20:00:00+00:00,Regular Season - 14,FT,531,Athletic Club,548,Real Sociedad,1,0
+1208621,2024-11-29 20:00:00+00:00,Regular Season - 15,FT,798,Mallorca,532,Valencia,2,1
+1208620,2024-11-30 13:00:00+00:00,Regular Season - 15,FT,529,Barcelona,534,Las Palmas,1,2
+1208622,2024-11-30 15:15:00+00:00,Regular Season - 15,FT,542,Alaves,537,Leganes,1,1
+1212924,2024-11-30 17:30:00+00:00,Regular Season - 15,FT,540,Espanyol,538,Celta Vigo,3,1
+1208624,2024-11-30 20:00:00+00:00,Regular Season - 15,FT,720,Valladolid,530,Atletico Madrid,0,5
+1208627,2024-12-01 13:00:00+00:00,Regular Season - 15,FT,533,Villarreal,547,Girona,2,2
+1208626,2024-12-01 15:15:00+00:00,Regular Season - 15,FT,541,Real Madrid,546,Getafe,2,0
+1208623,2024-12-01 17:30:00+00:00,Regular Season - 15,FT,728,Rayo Vallecano,531,Athletic Club,1,2
+1208625,2024-12-01 20:00:00+00:00,Regular Season - 15,FT,548,Real Sociedad,543,Real Betis,2,0
+1208628,2024-12-02 20:00:00+00:00,Regular Season - 15,FT,536,Sevilla,727,Osasuna,1,1
+1208661,2024-12-03 18:00:00+00:00,Regular Season - 19,FT,798,Mallorca,529,Barcelona,1,5
+1208656,2024-12-04 20:00:00+00:00,Regular Season - 19,FT,531,Athletic Club,541,Real Madrid,2,1
+1208631,2024-12-06 20:00:00+00:00,Regular Season - 16,FT,538,Celta Vigo,798,Mallorca,2,0
+1208633,2024-12-07 13:00:00+00:00,Regular Season - 16,FT,534,Las Palmas,720,Valladolid,2,1
+1208635,2024-12-07 15:15:00+00:00,Regular Season - 16,FT,543,Real Betis,529,Barcelona,2,2
+1208636,2024-12-07 17:30:00+00:00,Regular Season - 16,FT,532,Valencia,728,Rayo Vallecano,0,1
+1208632,2024-12-07 20:00:00+00:00,Regular Season - 16,FT,547,Girona,541,Real Madrid,0,3
+1208634,2024-12-08 13:00:00+00:00,Regular Season - 16,FT,537,Leganes,548,Real Sociedad,0,3
+1208629,2024-12-08 15:15:00+00:00,Regular Season - 16,FT,531,Athletic Club,533,Villarreal,2,0
+1208637,2024-12-08 17:30:00+00:00,Regular Season - 16,FT,727,Osasuna,542,Alaves,2,2
+1208630,2024-12-08 20:00:00+00:00,Regular Season - 16,FT,530,Atletico Madrid,536,Sevilla,4,3
+1212925,2024-12-09 20:00:00+00:00,Regular Season - 16,FT,546,Getafe,540,Espanyol,1,0
+1208645,2024-12-13 20:00:00+00:00,Regular Season - 17,FT,720,Valladolid,532,Valencia,1,0
+1212926,2024-12-14 13:00:00+00:00,Regular Season - 17,FT,540,Espanyol,727,Osasuna,0,0
+1208644,2024-12-14 15:15:00+00:00,Regular Season - 17,FT,798,Mallorca,547,Girona,2,1
+1208643,2024-12-14 17:30:00+00:00,Regular Season - 17,FT,536,Sevilla,538,Celta Vigo,1,0
+1208640,2024-12-14 20:00:00+00:00,Regular Season - 17,FT,728,Rayo Vallecano,541,Real Madrid,3,3
+1208638,2024-12-15 13:00:00+00:00,Regular Season - 17,FT,530,Atletico Madrid,546,Getafe,1,0
+1208641,2024-12-15 15:15:00+00:00,Regular Season - 17,FT,542,Alaves,531,Athletic Club,1,1
+1208642,2024-12-15 17:30:00+00:00,Regular Season - 17,FT,533,Villarreal,543,Real Betis,1,2
+1208646,2024-12-15 17:30:00+00:00,Regular Season - 17,FT,548,Real Sociedad,534,Las Palmas,0,0
+1208639,2024-12-15 20:00:00+00:00,Regular Season - 17,FT,529,Barcelona,537,Leganes,0,1
+1208599,2024-12-18 20:30:00+00:00,Regular Season - 12,FT,533,Villarreal,728,Rayo Vallecano,1,1
+1212922,2024-12-18 20:30:00+00:00,Regular Season - 13,FT,540,Espanyol,532,Valencia,1,1
+1208650,2024-12-20 20:00:00+00:00,Regular Season - 18,FT,547,Girona,720,Valladolid,3,0
+1208649,2024-12-21 13:00:00+00:00,Regular Season - 18,FT,546,Getafe,798,Mallorca,0,1
+1208648,2024-12-21 15:15:00+00:00,Regular Season - 18,FT,538,Celta Vigo,548,Real Sociedad,2,0
+1208653,2024-12-21 17:30:00+00:00,Regular Season - 18,FT,727,Osasuna,531,Athletic Club,1,2
+1208654,2024-12-21 20:00:00+00:00,Regular Season - 18,FT,529,Barcelona,530,Atletico Madrid,1,2
+1208655,2024-12-22 13:00:00+00:00,Regular Season - 18,FT,532,Valencia,542,Alaves,2,2
+1208651,2024-12-22 15:15:00+00:00,Regular Season - 18,FT,541,Real Madrid,536,Sevilla,4,2
+1212927,2024-12-22 17:30:00+00:00,Regular Season - 18,FT,534,Las Palmas,540,Espanyol,1,0
+1208652,2024-12-22 17:30:00+00:00,Regular Season - 18,FT,537,Leganes,533,Villarreal,2,5
+1208647,2024-12-22 20:00:00+00:00,Regular Season - 18,FT,543,Real Betis,728,Rayo Vallecano,1,1
+1208600,2025-01-03 20:00:00+00:00,Regular Season - 12,FT,532,Valencia,541,Real Madrid,1,2
+1208663,2025-01-10 20:00:00+00:00,Regular Season - 19,FT,728,Rayo Vallecano,538,Celta Vigo,2,1
+1208660,2025-01-11 13:00:00+00:00,Regular Season - 19,FT,542,Alaves,547,Girona,0,1
+1208662,2025-01-11 15:15:00+00:00,Regular Season - 19,FT,720,Valladolid,543,Real Betis,1,0
+1212928,2025-01-11 17:30:00+00:00,Regular Season - 19,FT,540,Espanyol,537,Leganes,1,1
+1208659,2025-01-11 20:00:00+00:00,Regular Season - 19,FT,536,Sevilla,532,Valencia,1,1
+1208664,2025-01-12 13:00:00+00:00,Regular Season - 19,FT,534,Las Palmas,546,Getafe,1,2
+1208657,2025-01-12 15:15:00+00:00,Regular Season - 19,FT,530,Atletico Madrid,727,Osasuna,1,0
+1208658,2025-01-13 20:00:00+00:00,Regular Season - 19,FT,548,Real Sociedad,533,Villarreal,1,0
+1212929,2025-01-17 20:00:00+00:00,Regular Season - 20,FT,540,Espanyol,720,Valladolid,2,1
+1208665,2025-01-18 13:00:00+00:00,Regular Season - 20,FT,547,Girona,536,Sevilla,1,2
+1208668,2025-01-18 15:15:00+00:00,Regular Season - 20,FT,537,Leganes,530,Atletico Madrid,1,0
+1208673,2025-01-18 17:30:00+00:00,Regular Season - 20,FT,543,Real Betis,542,Alaves,1,3
+1208669,2025-01-18 20:00:00+00:00,Regular Season - 20,FT,546,Getafe,529,Barcelona,1,1
+1208667,2025-01-19 13:00:00+00:00,Regular Season - 20,FT,538,Celta Vigo,531,Athletic Club,1,2
+1208672,2025-01-19 15:15:00+00:00,Regular Season - 20,FT,541,Real Madrid,534,Las Palmas,4,1
+1208666,2025-01-19 17:30:00+00:00,Regular Season - 20,FT,727,Osasuna,728,Rayo Vallecano,1,1
+1208671,2025-01-19 20:00:00+00:00,Regular Season - 20,FT,532,Valencia,548,Real Sociedad,1,0
+1208670,2025-01-20 20:00:00+00:00,Regular Season - 20,FT,533,Villarreal,798,Mallorca,4,0
+1208677,2025-01-24 20:00:00+00:00,Regular Season - 21,FT,534,Las Palmas,727,Osasuna,1,1
+1208679,2025-01-25 13:00:00+00:00,Regular Season - 21,FT,798,Mallorca,543,Real Betis,0,1
+1208675,2025-01-25 15:15:00+00:00,Regular Season - 21,FT,530,Atletico Madrid,533,Villarreal,1,1
+1212930,2025-01-25 17:30:00+00:00,Regular Season - 21,FT,536,Sevilla,540,Espanyol,1,1
+1208682,2025-01-25 20:00:00+00:00,Regular Season - 21,FT,720,Valladolid,541,Real Madrid,0,3
+1208681,2025-01-26 13:00:00+00:00,Regular Season - 21,FT,728,Rayo Vallecano,547,Girona,2,1
+1208680,2025-01-26 15:15:00+00:00,Regular Season - 21,FT,548,Real Sociedad,546,Getafe,0,3
+1208674,2025-01-26 17:30:00+00:00,Regular Season - 21,FT,531,Athletic Club,537,Leganes,0,0
+1208676,2025-01-26 20:00:00+00:00,Regular Season - 21,FT,529,Barcelona,532,Valencia,7,1
+1208678,2025-01-27 20:00:00+00:00,Regular Season - 21,FT,542,Alaves,538,Celta Vigo,1,1
+1208688,2025-01-31 20:00:00+00:00,Regular Season - 22,FT,537,Leganes,728,Rayo Vallecano,0,1
+1208684,2025-02-01 13:00:00+00:00,Regular Season - 22,FT,546,Getafe,536,Sevilla,0,0
+1208687,2025-02-01 15:15:00+00:00,Regular Season - 22,FT,533,Villarreal,720,Valladolid,5,1
+1208683,2025-02-01 17:30:00+00:00,Regular Season - 22,FT,530,Atletico Madrid,798,Mallorca,2,0
+1212931,2025-02-01 20:00:00+00:00,Regular Season - 22,FT,540,Espanyol,541,Real Madrid,1,0
+1208691,2025-02-02 13:00:00+00:00,Regular Season - 22,FT,529,Barcelona,542,Alaves,1,0
+1208690,2025-02-02 15:15:00+00:00,Regular Season - 22,FT,532,Valencia,538,Celta Vigo,2,1
+1208686,2025-02-02 17:30:00+00:00,Regular Season - 22,FT,727,Osasuna,548,Real Sociedad,2,1
+1208689,2025-02-02 20:00:00+00:00,Regular Season - 22,FT,543,Real Betis,531,Athletic Club,2,2
+1208685,2025-02-03 20:00:00+00:00,Regular Season - 22,FT,547,Girona,534,Las Palmas,2,1
+1208694,2025-02-07 20:00:00+00:00,Regular Season - 23,FT,728,Rayo Vallecano,720,Valladolid,1,0
+1208699,2025-02-08 13:00:00+00:00,Regular Season - 23,FT,538,Celta Vigo,543,Real Betis,3,2
+1208692,2025-02-08 15:15:00+00:00,Regular Season - 23,FT,531,Athletic Club,547,Girona,3,0
+1208695,2025-02-08 17:30:00+00:00,Regular Season - 23,FT,534,Las Palmas,533,Villarreal,1,2
+1208697,2025-02-08 20:00:00+00:00,Regular Season - 23,FT,541,Real Madrid,530,Atletico Madrid,1,1
+1208696,2025-02-09 13:00:00+00:00,Regular Season - 23,FT,542,Alaves,546,Getafe,0,1
+1208700,2025-02-09 15:15:00+00:00,Regular Season - 23,FT,532,Valencia,537,Leganes,2,0
+1212932,2025-02-09 17:30:00+00:00,Regular Season - 23,FT,548,Real Sociedad,540,Espanyol,2,1
+1208698,2025-02-09 20:00:00+00:00,Regular Season - 23,FT,536,Sevilla,529,Barcelona,1,4
+1208693,2025-02-10 20:00:00+00:00,Regular Season - 23,FT,798,Mallorca,727,Osasuna,1,1
+1208705,2025-02-14 20:00:00+00:00,Regular Season - 24,FT,547,Girona,546,Getafe,1,2
+1208709,2025-02-15 13:00:00+00:00,Regular Season - 24,FT,537,Leganes,542,Alaves,3,3
+1208704,2025-02-15 15:15:00+00:00,Regular Season - 24,FT,727,Osasuna,541,Real Madrid,1,1
+1208701,2025-02-15 17:30:00+00:00,Regular Season - 24,FT,530,Atletico Madrid,538,Celta Vigo,1,1
+1208707,2025-02-15 20:00:00+00:00,Regular Season - 24,FT,533,Villarreal,532,Valencia,1,1
+1212933,2025-02-16 13:00:00+00:00,Regular Season - 24,FT,540,Espanyol,531,Athletic Club,1,1
+1208706,2025-02-16 15:15:00+00:00,Regular Season - 24,FT,720,Valladolid,536,Sevilla,0,4
+1208708,2025-02-16 17:30:00+00:00,Regular Season - 24,FT,798,Mallorca,534,Las Palmas,3,1
+1208703,2025-02-16 20:00:00+00:00,Regular Season - 24,FT,543,Real Betis,548,Real Sociedad,3,0
+1208702,2025-02-17 20:00:00+00:00,Regular Season - 24,FT,529,Barcelona,728,Rayo Vallecano,1,0
+1208711,2025-02-21 20:00:00+00:00,Regular Season - 25,FT,538,Celta Vigo,727,Osasuna,1,0
+1212934,2025-02-22 13:00:00+00:00,Regular Season - 25,FT,542,Alaves,540,Espanyol,0,1
+1208712,2025-02-22 15:15:00+00:00,Regular Season - 25,FT,728,Rayo Vallecano,533,Villarreal,0,1
+1208713,2025-02-22 17:30:00+00:00,Regular Season - 25,FT,532,Valencia,530,Atletico Madrid,0,3
+1208714,2025-02-22 20:00:00+00:00,Regular Season - 25,FT,534,Las Palmas,529,Barcelona,0,2
+1208710,2025-02-23 13:00:00+00:00,Regular Season - 25,FT,531,Athletic Club,720,Valladolid,7,1
+1208716,2025-02-23 15:15:00+00:00,Regular Season - 25,FT,541,Real Madrid,547,Girona,2,0
+1208715,2025-02-23 17:30:00+00:00,Regular Season - 25,FT,546,Getafe,543,Real Betis,1,2
+1208718,2025-02-23 20:00:00+00:00,Regular Season - 25,FT,548,Real Sociedad,537,Leganes,3,0
+1208717,2025-02-24 20:00:00+00:00,Regular Season - 25,FT,536,Sevilla,798,Mallorca,1,1
+1208726,2025-02-28 20:00:00+00:00,Regular Season - 26,FT,720,Valladolid,534,Las Palmas,1,1
+1208724,2025-03-01 13:00:00+00:00,Regular Season - 26,FT,547,Girona,538,Celta Vigo,2,2
+1208722,2025-03-01 15:15:00+00:00,Regular Season - 26,FT,728,Rayo Vallecano,536,Sevilla,1,1
+1208720,2025-03-01 17:30:00+00:00,Regular Season - 26,FT,543,Real Betis,541,Real Madrid,2,1
+1208723,2025-03-01 20:00:00+00:00,Regular Season - 26,FT,530,Atletico Madrid,531,Athletic Club,1,0
+1208725,2025-03-02 13:00:00+00:00,Regular Season - 26,FT,537,Leganes,546,Getafe,1,0
+1208719,2025-03-02 15:15:00+00:00,Regular Season - 26,FT,529,Barcelona,548,Real Sociedad,4,0
+1208727,2025-03-02 17:30:00+00:00,Regular Season - 26,FT,798,Mallorca,542,Alaves,1,1
+1208721,2025-03-02 20:00:00+00:00,Regular Season - 26,FT,727,Osasuna,532,Valencia,3,3
+1208731,2025-03-08 13:00:00+00:00,Regular Season - 27,FT,538,Celta Vigo,537,Leganes,2,1
+1208734,2025-03-08 15:15:00+00:00,Regular Season - 27,FT,542,Alaves,533,Villarreal,1,0
+1208733,2025-03-08 17:30:00+00:00,Regular Season - 27,FT,532,Valencia,720,Valladolid,2,1
+1208735,2025-03-09 13:00:00+00:00,Regular Season - 27,FT,546,Getafe,530,Atletico Madrid,2,1
+1208736,2025-03-09 15:15:00+00:00,Regular Season - 27,FT,541,Real Madrid,728,Rayo Vallecano,2,1
+1208728,2025-03-09 17:30:00+00:00,Regular Season - 27,FT,531,Athletic Club,798,Mallorca,1,1
+1208730,2025-03-09 17:30:00+00:00,Regular Season - 27,FT,543,Real Betis,534,Las Palmas,1,0
+1208732,2025-03-09 20:00:00+00:00,Regular Season - 27,FT,548,Real Sociedad,536,Sevilla,0,1
+1212936,2025-03-10 20:00:00+00:00,Regular Season - 27,FT,540,Espanyol,547,Girona,1,1
+1208745,2025-03-14 20:00:00+00:00,Regular Season - 28,FT,534,Las Palmas,542,Alaves,2,2
+1208742,2025-03-15 13:00:00+00:00,Regular Season - 28,FT,720,Valladolid,538,Celta Vigo,0,1
+1212937,2025-03-15 15:15:00+00:00,Regular Season - 28,FT,798,Mallorca,540,Espanyol,2,1
+1208744,2025-03-15 17:30:00+00:00,Regular Season - 28,FT,533,Villarreal,541,Real Madrid,1,2
+1208738,2025-03-15 20:00:00+00:00,Regular Season - 28,FT,547,Girona,532,Valencia,1,1
+1208741,2025-03-16 13:00:00+00:00,Regular Season - 28,FT,537,Leganes,543,Real Betis,2,3
+1208740,2025-03-16 15:15:00+00:00,Regular Season - 28,FT,536,Sevilla,531,Athletic Club,0,1
+1208743,2025-03-16 17:30:00+00:00,Regular Season - 28,FT,727,Osasuna,546,Getafe,1,2
+1208739,2025-03-16 17:30:00+00:00,Regular Season - 28,FT,728,Rayo Vallecano,548,Real Sociedad,2,2
+1208737,2025-03-16 20:00:00+00:00,Regular Season - 28,FT,530,Atletico Madrid,529,Barcelona,2,4
+1208729,2025-03-27 20:00:00+00:00,Regular Season - 27,FT,529,Barcelona,727,Osasuna,3,0
+1208751,2025-03-29 13:00:00+00:00,Regular Season - 29,FT,548,Real Sociedad,720,Valladolid,2,1
+1212938,2025-03-29 15:15:00+00:00,Regular Season - 29,FT,540,Espanyol,530,Atletico Madrid,1,1
+1208752,2025-03-29 17:30:00+00:00,Regular Season - 29,FT,542,Alaves,728,Rayo Vallecano,0,2
+1208754,2025-03-29 20:00:00+00:00,Regular Season - 29,FT,541,Real Madrid,537,Leganes,3,2
+1208750,2025-03-30 12:00:00+00:00,Regular Season - 29,FT,546,Getafe,533,Villarreal,1,2
+1208747,2025-03-30 14:15:00+00:00,Regular Season - 29,FT,529,Barcelona,547,Girona,4,1
+1208746,2025-03-30 16:30:00+00:00,Regular Season - 29,FT,531,Athletic Club,727,Osasuna,0,0
+1208753,2025-03-30 16:30:00+00:00,Regular Season - 29,FT,532,Valencia,798,Mallorca,1,0
+1208748,2025-03-30 19:00:00+00:00,Regular Season - 29,FT,543,Real Betis,536,Sevilla,2,1
+1208749,2025-03-31 19:00:00+00:00,Regular Season - 29,FT,538,Celta Vigo,534,Las Palmas,1,1
+1212939,2025-04-04 19:00:00+00:00,Regular Season - 30,FT,728,Rayo Vallecano,540,Espanyol,0,4
+1208763,2025-04-05 12:00:00+00:00,Regular Season - 30,FT,547,Girona,542,Alaves,0,1
+1208756,2025-04-05 14:15:00+00:00,Regular Season - 30,FT,541,Real Madrid,532,Valencia,1,2
+1208761,2025-04-05 16:30:00+00:00,Regular Season - 30,FT,798,Mallorca,538,Celta Vigo,1,2
+1208755,2025-04-05 19:00:00+00:00,Regular Season - 30,FT,529,Barcelona,543,Real Betis,1,1
+1208757,2025-04-06 12:00:00+00:00,Regular Season - 30,FT,534,Las Palmas,548,Real Sociedad,1,3
+1208760,2025-04-06 14:15:00+00:00,Regular Season - 30,FT,536,Sevilla,530,Atletico Madrid,1,2
+1208762,2025-04-06 16:30:00+00:00,Regular Season - 30,FT,720,Valladolid,546,Getafe,0,4
+1208759,2025-04-06 19:00:00+00:00,Regular Season - 30,FT,533,Villarreal,531,Athletic Club,0,0
+1208758,2025-04-07 19:00:00+00:00,Regular Season - 30,FT,537,Leganes,727,Osasuna,1,1
+1208772,2025-04-11 19:00:00+00:00,Regular Season - 31,FT,532,Valencia,536,Sevilla,1,0
+1208771,2025-04-12 12:00:00+00:00,Regular Season - 31,FT,548,Real Sociedad,798,Mallorca,0,2
+1208767,2025-04-12 14:15:00+00:00,Regular Season - 31,FT,546,Getafe,534,Las Palmas,1,3
+1212940,2025-04-12 16:30:00+00:00,Regular Season - 31,FT,538,Celta Vigo,540,Espanyol,0,2
+1208769,2025-04-12 19:00:00+00:00,Regular Season - 31,FT,537,Leganes,529,Barcelona,0,1
+1208770,2025-04-13 12:00:00+00:00,Regular Season - 31,FT,727,Osasuna,547,Girona,2,1
+1208768,2025-04-13 14:15:00+00:00,Regular Season - 31,FT,542,Alaves,541,Real Madrid,0,1
+1208766,2025-04-13 16:30:00+00:00,Regular Season - 31,FT,543,Real Betis,533,Villarreal,1,2
+1208764,2025-04-13 19:00:00+00:00,Regular Season - 31,FT,531,Athletic Club,728,Rayo Vallecano,3,1
+1208765,2025-04-14 19:00:00+00:00,Regular Season - 31,FT,530,Atletico Madrid,720,Valladolid,4,2
+1212941,2025-04-18 19:00:00+00:00,Regular Season - 32,FT,540,Espanyol,546,Getafe,1,0
+1208774,2025-04-19 12:00:00+00:00,Regular Season - 32,FT,728,Rayo Vallecano,532,Valencia,1,1
+1208773,2025-04-19 14:15:00+00:00,Regular Season - 32,FT,529,Barcelona,538,Celta Vigo,4,3
+1208781,2025-04-19 16:30:00+00:00,Regular Season - 32,FT,798,Mallorca,537,Leganes,0,0
+1208776,2025-04-19 19:00:00+00:00,Regular Season - 32,FT,534,Las Palmas,530,Atletico Madrid,1,0
+1208778,2025-04-20 12:00:00+00:00,Regular Season - 32,FT,720,Valladolid,727,Osasuna,2,3
+1208779,2025-04-20 14:15:00+00:00,Regular Season - 32,FT,533,Villarreal,548,Real Sociedad,2,2
+1208780,2025-04-20 16:30:00+00:00,Regular Season - 32,FT,536,Sevilla,542,Alaves,1,1
+1208775,2025-04-20 19:00:00+00:00,Regular Season - 32,FT,541,Real Madrid,531,Athletic Club,1,0
+1208777,2025-04-21 19:00:00+00:00,Regular Season - 32,FT,547,Girona,543,Real Betis,1,3
+1212942,2025-04-22 17:00:00+00:00,Regular Season - 33,FT,532,Valencia,540,Espanyol,1,1
+1208784,2025-04-22 19:30:00+00:00,Regular Season - 33,FT,529,Barcelona,798,Mallorca,1,0
+1208782,2025-04-23 17:00:00+00:00,Regular Season - 33,FT,531,Athletic Club,534,Las Palmas,1,0
+1208786,2025-04-23 17:00:00+00:00,Regular Season - 33,FT,538,Celta Vigo,533,Villarreal,3,0
+1208789,2025-04-23 19:30:00+00:00,Regular Season - 33,FT,542,Alaves,548,Real Sociedad,1,0
+1208787,2025-04-23 19:30:00+00:00,Regular Season - 33,FT,546,Getafe,541,Real Madrid,0,1
+1208790,2025-04-24 17:00:00+00:00,Regular Season - 33,FT,537,Leganes,547,Girona,1,1
+1208788,2025-04-24 17:00:00+00:00,Regular Season - 33,FT,727,Osasuna,536,Sevilla,1,0
+1208783,2025-04-24 19:30:00+00:00,Regular Season - 33,FT,530,Atletico Madrid,728,Rayo Vallecano,3,0
+1208785,2025-04-24 19:30:00+00:00,Regular Season - 33,FT,543,Real Betis,720,Valladolid,5,1
+1212935,2025-04-27 14:15:00+00:00,Regular Season - 26,FT,533,Villarreal,540,Espanyol,1,0
+1208797,2025-05-02 19:00:00+00:00,Regular Season - 34,FT,728,Rayo Vallecano,546,Getafe,1,0
+1208793,2025-05-03 12:00:00+00:00,Regular Season - 34,FT,542,Alaves,530,Atletico Madrid,0,0
+1208798,2025-05-03 14:15:00+00:00,Regular Season - 34,FT,533,Villarreal,727,Osasuna,4,2
+1208792,2025-05-03 16:30:00+00:00,Regular Season - 34,FT,534,Las Palmas,532,Valencia,2,3
+1208795,2025-05-03 19:00:00+00:00,Regular Season - 34,FT,720,Valladolid,529,Barcelona,1,2
+1208796,2025-05-04 12:00:00+00:00,Regular Season - 34,FT,541,Real Madrid,538,Celta Vigo,3,2
+1208799,2025-05-04 14:15:00+00:00,Regular Season - 34,FT,536,Sevilla,537,Leganes,2,2
+1212943,2025-05-04 16:30:00+00:00,Regular Season - 34,FT,540,Espanyol,543,Real Betis,1,2
+1208794,2025-05-04 19:00:00+00:00,Regular Season - 34,FT,548,Real Sociedad,531,Athletic Club,0,0
+1208791,2025-05-05 19:00:00+00:00,Regular Season - 34,FT,547,Girona,798,Mallorca,1,0
+1208806,2025-05-09 19:00:00+00:00,Regular Season - 35,FT,534,Las Palmas,728,Rayo Vallecano,0,1
+1208807,2025-05-10 12:00:00+00:00,Regular Season - 35,FT,532,Valencia,546,Getafe,3,0
+1208803,2025-05-10 14:15:00+00:00,Regular Season - 35,FT,538,Celta Vigo,536,Sevilla,3,2
+1208804,2025-05-10 16:30:00+00:00,Regular Season - 35,FT,547,Girona,533,Villarreal,0,1
+1208805,2025-05-10 16:30:00+00:00,Regular Season - 35,FT,798,Mallorca,720,Valladolid,2,1
+1208800,2025-05-10 19:00:00+00:00,Regular Season - 35,FT,530,Atletico Madrid,548,Real Sociedad,4,0
+1212944,2025-05-11 12:00:00+00:00,Regular Season - 35,FT,537,Leganes,540,Espanyol,3,2
+1208801,2025-05-11 14:15:00+00:00,Regular Season - 35,FT,529,Barcelona,541,Real Madrid,4,3
+1208808,2025-05-11 16:30:00+00:00,Regular Season - 35,FT,531,Athletic Club,542,Alaves,1,0
+1208802,2025-05-11 19:00:00+00:00,Regular Season - 35,FT,543,Real Betis,727,Osasuna,1,1
+1208814,2025-05-13 17:00:00+00:00,Regular Season - 36,FT,720,Valladolid,547,Girona,0,1
+1208813,2025-05-13 18:00:00+00:00,Regular Season - 36,FT,548,Real Sociedad,538,Celta Vigo,0,1
+1208816,2025-05-13 19:30:00+00:00,Regular Season - 36,FT,536,Sevilla,534,Las Palmas,1,0
+1208817,2025-05-14 17:00:00+00:00,Regular Season - 36,FT,533,Villarreal,537,Leganes,3,0
+1208809,2025-05-14 17:00:00+00:00,Regular Season - 36,FT,542,Alaves,532,Valencia,1,0
+1208815,2025-05-14 19:30:00+00:00,Regular Season - 36,FT,541,Real Madrid,798,Mallorca,2,1
+1208811,2025-05-15 17:00:00+00:00,Regular Season - 36,FT,727,Osasuna,530,Atletico Madrid,2,0
+1208812,2025-05-15 17:00:00+00:00,Regular Season - 36,FT,728,Rayo Vallecano,543,Real Betis,2,2
+1212945,2025-05-15 19:30:00+00:00,Regular Season - 36,FT,540,Espanyol,529,Barcelona,0,2
+1208810,2025-05-15 19:30:00+00:00,Regular Season - 36,FT,546,Getafe,531,Athletic Club,0,2
+1208819,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,529,Barcelona,533,Villarreal,2,3
+1208818,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,530,Atletico Madrid,543,Real Betis,4,1
+1208821,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,532,Valencia,531,Athletic Club,0,1
+1208826,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,534,Las Palmas,537,Leganes,0,1
+1208824,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,536,Sevilla,541,Real Madrid,0,2
+1208820,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,538,Celta Vigo,728,Rayo Vallecano,1,2
+1208823,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,548,Real Sociedad,547,Girona,3,2
+1208825,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,720,Valladolid,542,Alaves,0,1
+1212946,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,727,Osasuna,540,Espanyol,2,0
+1208822,2025-05-18 17:00:00+00:00,Regular Season - 37,FT,798,Mallorca,546,Getafe,1,2
+1208828,2025-05-23 19:00:00+00:00,Regular Season - 38,FT,543,Real Betis,532,Valencia,1,1
+1208829,2025-05-24 14:15:00+00:00,Regular Season - 38,FT,541,Real Madrid,548,Real Sociedad,2,0
+1208831,2025-05-24 16:30:00+00:00,Regular Season - 38,FT,537,Leganes,720,Valladolid,3,0
+1212947,2025-05-24 16:30:00+00:00,Regular Season - 38,FT,540,Espanyol,534,Las Palmas,2,0
+1208830,2025-05-24 19:00:00+00:00,Regular Season - 38,FT,542,Alaves,727,Osasuna,1,1
+1208833,2025-05-24 19:00:00+00:00,Regular Season - 38,FT,546,Getafe,538,Celta Vigo,1,2
+1208834,2025-05-24 19:00:00+00:00,Regular Season - 38,FT,728,Rayo Vallecano,798,Mallorca,0,0
+1208832,2025-05-25 12:00:00+00:00,Regular Season - 38,FT,547,Girona,530,Atletico Madrid,0,4
+1208835,2025-05-25 14:15:00+00:00,Regular Season - 38,FT,533,Villarreal,536,Sevilla,4,2
+1208827,2025-05-25 19:00:00+00:00,Regular Season - 38,FT,531,Athletic Club,529,Barcelona,0,3

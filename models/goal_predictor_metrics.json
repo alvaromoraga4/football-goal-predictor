@@ -1,0 +1,35 @@
+{
+  "model": "LogisticRegression",
+  "features": [
+    "prior_matches",
+    "prior_scoring_rate",
+    "scoring_rate_last_3",
+    "minutes_last_3_mean",
+    "assists_last_3"
+  ],
+  "metrics": {
+    "roc_auc": 0.5467467467467467,
+    "precision": 0.14084507042253522,
+    "recall": 0.3333333333333333,
+    "f1": 0.19801980198019803
+  },
+  "threshold": 0.1,
+  "train_rows": 1468,
+  "test_rows": 363,
+  "excluded_unknown_targets": 134,
+  "train_end": "2024-09-17T17:00:00+00:00",
+  "test_start": "2024-09-18T17:00:00+00:00",
+  "train_positive_rate": 0.07629427792915532,
+  "test_positive_rate": 0.08264462809917356,
+  "train_feature_coverage": {
+    "prior_matches": 1.0,
+    "prior_scoring_rate": 0.6151226158038147,
+    "scoring_rate_last_3": 0.23228882833787465,
+    "minutes_last_3_mean": 0.2826975476839237,
+    "assists_last_3": 0.2826975476839237,
+    "shots_last_3_mean": 0.03474114441416894,
+    "shots_on_last_3_mean": 0.004768392370572207
+  },
+  "sklearn_version": "1.9.1",
+  "note": "Modelo ajustado solo en train; sin reentrenar con test. Evaluación retrospectiva condicionada a participación. Umbral fijo 0.10."
+}

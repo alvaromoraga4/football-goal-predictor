@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: football-goal-predictor
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn --timeout 600 app:server"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.0"

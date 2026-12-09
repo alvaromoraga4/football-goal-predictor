@@ -1,0 +1,47 @@
+{
+  "cached_fixture_count": 62,
+  "complete_rounds": [
+    "Regular Season - 1",
+    "Regular Season - 2",
+    "Regular Season - 3",
+    "Regular Season - 4",
+    "Regular Season - 5",
+    "Regular Season - 6"
+  ],
+  "min_date_utc": "2024-08-15T17:00:00+00:00",
+  "max_date_utc": "2024-09-23T19:00:00+00:00",
+  "chronologically_continuous": true,
+  "continuous_prefix_from_season_start": true,
+  "rows": 1965,
+  "unique_players": 444,
+  "scored_0": 1689,
+  "scored_1": 142,
+  "scored_unknown": 134,
+  "rows_by_prior_matches": {
+    "0": 444,
+    "1": 412,
+    "2": 363,
+    "3": 310,
+    "4": 242,
+    "5+": 194
+  },
+  "scored_last_3_available_rows": 612,
+  "last_3_available_rows_by_feature": {
+    "scored_last_3": 612,
+    "scoring_rate_last_3": 612,
+    "minutes_last_3_mean": 746,
+    "shots_last_3_mean": 90,
+    "shots_on_last_3_mean": 18,
+    "assists_last_3": 746
+  },
+  "last_3_available_percent_by_feature": {
+    "scored_last_3": 31.15,
+    "scoring_rate_last_3": 31.15,
+    "minutes_last_3_mean": 37.96,
+    "shots_last_3_mean": 4.58,
+    "shots_on_last_3_mean": 0.92,
+    "assists_last_3": 37.96
+  },
+  "all_last_3_available_percent": 0.92,
+  "any_last_3_available_percent": 37.96
+}

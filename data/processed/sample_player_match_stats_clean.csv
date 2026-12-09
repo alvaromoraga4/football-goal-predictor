@@ -1,0 +1,158 @@
+fixture_id,team_id,team_name,player_id,player_name,position,rating,captain,substitute,minutes,goals,assists,shots_total,shots_on,passes_total,passes_key,passes_accuracy,tackles_total,interceptions,duels_total,duels_won,fouls_drawn,fouls_committed,yellow_cards,red_cards,penalty_scored,penalty_missed,played,participation_reason,goals_imputed_zero,scored
+1208494,531,Athletic Club,312468,Alex Padilla,G,6.7,False,False,90.0,0.0,0.0,,,36.0,,19.0,,,1.0,1.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47299,Andoni Gorosabel,D,6.2,False,False,81.0,0.0,0.0,,,20.0,,16.0,1.0,,6.0,2.0,,3.0,1,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47271,Yeray Álvarez,D,6.9,False,False,90.0,0.0,0.0,,,59.0,,52.0,1.0,2.0,10.0,5.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,183849,Aitor Paredes,D,6.6,False,False,81.0,0.0,0.0,,,56.0,1.0,49.0,,,6.0,4.0,2.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47273,Yuri Berchiche,D,7.2,False,False,90.0,0.0,0.0,1.0,1.0,46.0,,40.0,1.0,1.0,7.0,4.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,182617,Beñat Prados,M,6.3,False,False,57.0,0.0,0.0,,,28.0,1.0,20.0,1.0,,12.0,6.0,1.0,1.0,1,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47418,Mikel Vesga,M,6.5,False,False,57.0,0.0,0.0,,,38.0,,27.0,2.0,1.0,6.0,2.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47294,Iñaki Williams,M,6.7,True,False,90.0,0.0,0.0,1.0,,22.0,,15.0,1.0,,8.0,4.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,128398,Oihan Sancet,M,7.2,False,False,90.0,1.0,0.0,1.0,1.0,23.0,,18.0,1.0,,6.0,2.0,1.0,1.0,0,0,0,0,1,minutos positivos,False,1
+1208494,531,Athletic Club,30510,Álex Berenguer,M,6.5,False,False,72.0,0.0,0.0,,,17.0,,11.0,1.0,,14.0,7.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47291,Gorka Guruzeta,F,6.9,False,False,90.0,0.0,1.0,,,21.0,2.0,16.0,,,12.0,1.0,1.0,3.0,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,898,Ander Herrera,M,6.6,False,True,33.0,0.0,0.0,,,32.0,1.0,27.0,1.0,,9.0,5.0,2.0,2.0,1,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,332308,Unai Gómez,M,6.3,False,True,33.0,0.0,0.0,,,8.0,,7.0,,,7.0,3.0,1.0,1.0,1,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,183799,Nico Williams,F,7.2,False,True,18.0,0.0,0.0,2.0,2.0,6.0,,4.0,,,1.0,1.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47278,Daniel Vivian,D,6.7,False,True,9.0,0.0,0.0,,,18.0,,18.0,,,2.0,,,,0,0,0,0,1,minutos positivos,True,0
+1208494,531,Athletic Club,47276,Íñigo Lekue,D,6.9,False,True,9.0,0.0,0.0,,,14.0,1.0,13.0,,,1.0,1.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,47247,David Soria,G,6.9,False,False,90.0,0.0,0.0,,,16.0,,6.0,,,1.0,1.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,119742,Juan Iglesias,D,7.0,False,False,90.0,0.0,0.0,,,13.0,,7.0,5.0,6.0,14.0,6.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,47250,Djené,D,6.9,True,False,90.0,0.0,0.0,,,16.0,,13.0,,2.0,2.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,6168,Omar Alderete,D,7.3,False,False,90.0,0.0,0.0,,,27.0,1.0,16.0,1.0,,5.0,4.0,,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,18867,Diego Rico,D,6.9,False,False,90.0,0.0,0.0,,,20.0,1.0,13.0,5.0,,9.0,7.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,325415,Nabil Aberdin,M,7.3,False,False,90.0,0.0,0.0,1.0,,19.0,,11.0,4.0,,13.0,11.0,1.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,67955,Carles Pérez,M,6.9,False,False,45.0,0.0,0.0,2.0,,8.0,1.0,5.0,,,8.0,4.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,47085,Luis Milla,M,6.6,False,False,90.0,0.0,1.0,,,26.0,2.0,15.0,,1.0,12.0,3.0,1.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,47258,Mauro Arambarri,M,6.3,False,False,40.0,0.0,0.0,,,9.0,,4.0,,,2.0,,,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,47306,Álex Sola,M,6.3,False,False,79.0,0.0,0.0,1.0,,10.0,1.0,5.0,1.0,,9.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,403554,Christantus Uche,F,7.2,False,False,90.0,1.0,0.0,1.0,1.0,11.0,1.0,7.0,2.0,,15.0,9.0,4.0,2.0,1,0,0,0,1,minutos positivos,False,1
+1208494,546,Getafe,143,Carles Aleñá,M,6.9,False,True,50.0,0.0,0.0,1.0,1.0,12.0,,9.0,2.0,,9.0,5.0,2.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,270516,Peter González,F,6.6,False,True,45.0,0.0,0.0,1.0,,7.0,,5.0,,,5.0,2.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208494,546,Getafe,364415,Yellu Santiago,M,6.6,False,True,11.0,0.0,0.0,,,,,,2.0,,4.0,3.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,46672,Rui Silva,G,6.7,False,False,90.0,0.0,0.0,,,38.0,,30.0,,,1.0,1.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,1264,Youssouf Sabaly,D,7.0,False,False,90.0,0.0,0.0,1.0,,28.0,1.0,23.0,2.0,1.0,3.0,2.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,1561,Marc Bartra,D,7.7,False,False,90.0,1.0,0.0,1.0,1.0,44.0,,38.0,1.0,2.0,3.0,2.0,,,0,0,0,0,1,minutos positivos,False,1
+1208495,543,Real Betis,47302,Diego Llorente,D,6.9,False,False,90.0,0.0,0.0,,,53.0,,44.0,,1.0,4.0,2.0,,2.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,20600,Romain Perraud,D,6.2,False,False,90.0,0.0,0.0,1.0,,25.0,,16.0,2.0,1.0,14.0,5.0,1.0,2.0,1,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,1580,William Carvalho,M,6.9,False,False,77.0,0.0,0.0,1.0,1.0,34.0,,31.0,1.0,1.0,4.0,2.0,,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,47341,Marc Roca,M,6.6,False,False,77.0,0.0,0.0,,,18.0,1.0,14.0,,1.0,,,,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,1697,Pablo Fornals,M,6.7,False,False,59.0,0.0,0.0,1.0,,21.0,2.0,15.0,1.0,2.0,4.0,1.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,668,Nabil Fekir,M,7.9,True,False,90.0,0.0,1.0,2.0,,27.0,5.0,25.0,3.0,,11.0,6.0,3.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,47320,Juanmi,M,7.3,False,False,59.0,0.0,0.0,1.0,,9.0,1.0,7.0,3.0,1.0,13.0,7.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,47119,Aitor Ruibal,F,6.3,False,False,70.0,0.0,0.0,2.0,1.0,16.0,2.0,11.0,1.0,,5.0,1.0,,1.0,1,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,185477,Rodri Sánchez,M,6.6,False,True,31.0,0.0,0.0,1.0,1.0,13.0,,10.0,1.0,1.0,7.0,2.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,181421,Abdessamad Ezzalzouli,F,7.0,False,True,31.0,0.0,0.0,,,9.0,,8.0,3.0,1.0,9.0,7.0,,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,47579,Chimy Ávila,F,6.9,False,True,20.0,0.0,0.0,1.0,,5.0,2.0,5.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,286084,Sergi Altimira,M,6.9,False,True,13.0,0.0,0.0,,,20.0,1.0,18.0,,,1.0,1.0,,,0,0,0,0,1,minutos positivos,True,0
+1208495,543,Real Betis,133185,Johnny,M,7.0,False,True,13.0,0.0,0.0,2.0,,10.0,,10.0,,1.0,1.0,1.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,158,Paulo Gazzaniga,G,6.9,False,False,90.0,0.0,0.0,,,39.0,,27.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,283668,Arnau Martínez,D,6.9,True,False,90.0,0.0,0.0,,,75.0,,66.0,2.0,,2.0,2.0,,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,47334,David López,D,6.9,False,False,90.0,0.0,0.0,,,59.0,,58.0,2.0,,5.0,2.0,,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,531,Daley Blind,D,7.6,False,False,90.0,0.0,0.0,,,80.0,,71.0,4.0,5.0,8.0,7.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,162032,Miguel Gutiérrez,D,6.9,False,False,90.0,0.0,0.0,,,43.0,2.0,37.0,1.0,,5.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,2449,Yangel Herrera,M,7.5,False,False,70.0,0.0,0.0,1.0,,34.0,1.0,26.0,7.0,,16.0,10.0,1.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,18949,Oriol Romeu,M,6.6,False,False,66.0,0.0,0.0,,,54.0,,49.0,,1.0,6.0,1.0,1.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,1700,Iván Martín,M,6.9,False,False,90.0,0.0,0.0,,,70.0,3.0,62.0,1.0,,5.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,2061,Bryan Gil,F,7.7,False,False,81.0,0.0,0.0,4.0,1.0,40.0,2.0,36.0,4.0,1.0,20.0,9.0,2.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,155,Abel Ruíz,F,6.3,False,False,81.0,0.0,0.0,1.0,,15.0,1.0,14.0,,1.0,5.0,1.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,47520,Portu,F,6.9,False,False,66.0,0.0,0.0,,,23.0,1.0,19.0,,,2.0,2.0,2.0,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,306727,Jhon Solís,M,6.7,False,True,24.0,0.0,0.0,,,19.0,,18.0,,,2.0,,,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,389602,Iker Almena,F,7.2,False,True,24.0,0.0,1.0,1.0,,8.0,1.0,6.0,,,3.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,336674,Gabriel Misehouy,M,7.3,False,True,20.0,1.0,0.0,1.0,1.0,6.0,1.0,6.0,,,,,,,0,0,0,0,1,minutos positivos,False,1
+1208495,547,Girona,66407,Ladislav Krejčí,D,6.7,False,True,9.0,0.0,0.0,,,11.0,,11.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208495,547,Girona,2617,Cristhian Stuani,F,6.7,False,True,9.0,0.0,0.0,,,1.0,,1.0,,,1.0,,,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,47427,Iván Villar,G,6.3,False,False,90.0,0.0,0.0,,,20.0,,17.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,18896,Javier Manquillo,D,6.5,False,False,45.0,0.0,0.0,,,41.0,,35.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,47988,Carl Starfelt,D,6.6,False,False,45.0,0.0,0.0,,,59.0,1.0,58.0,,2.0,4.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,286559,Carlos Domínguez,D,7.0,False,False,90.0,0.0,0.0,,,92.0,,79.0,,1.0,8.0,7.0,,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,329720,Hugo Álvarez,M,6.9,False,False,90.0,0.0,1.0,,,43.0,1.0,32.0,3.0,,15.0,8.0,2.0,2.0,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,286796,Damián Rodríguez,M,6.9,False,False,90.0,0.0,0.0,,,49.0,,44.0,1.0,3.0,5.0,2.0,1.0,1.0,1,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,47435,Fran Beltrán,M,6.5,False,False,65.0,0.0,0.0,1.0,,41.0,,37.0,2.0,1.0,7.0,2.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,162712,Óscar Mingueza,M,7.7,False,False,90.0,0.0,0.0,1.0,1.0,57.0,1.0,46.0,3.0,1.0,4.0,4.0,,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,47445,Iago Aspas,F,7.5,True,False,90.0,1.0,0.0,3.0,2.0,31.0,,24.0,,,8.0,4.0,3.0,1.0,1,0,0,0,1,minutos positivos,False,1
+1208501,538,Celta Vigo,22235,Jonathan Bamba,F,6.3,False,False,45.0,0.0,0.0,,,19.0,,16.0,1.0,,4.0,3.0,2.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,26845,Anastasios Douvikas,F,6.9,False,False,78.0,0.0,0.0,,,9.0,,6.0,1.0,,13.0,11.0,8.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,384135,Javi Rodríguez,D,7.3,False,True,45.0,0.0,0.0,,,27.0,,25.0,1.0,1.0,4.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,1364,Jailson,M,6.9,False,True,45.0,0.0,0.0,,,34.0,,30.0,1.0,2.0,6.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,269163,Williot Swedberg,M,8.0,False,True,45.0,1.0,1.0,1.0,1.0,9.0,1.0,8.0,,,2.0,1.0,1.0,1.0,0,0,0,0,1,minutos positivos,False,1
+1208501,538,Celta Vigo,162123,Ilaix Moriba,M,7.0,False,True,25.0,0.0,0.0,,,15.0,1.0,12.0,4.0,,9.0,6.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,538,Celta Vigo,47348,Borja Iglesias,F,6.6,False,True,12.0,0.0,0.0,,,5.0,,2.0,1.0,,2.0,2.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,47353,Antonio Sivera,G,6.5,False,False,90.0,0.0,0.0,,,31.0,,11.0,,,,,,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,187214,Carlos Vicente,D,6.6,False,False,90.0,0.0,0.0,,,34.0,2.0,31.0,2.0,2.0,5.0,2.0,,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,46813,Abdelkabir Abqar,D,6.0,False,False,90.0,0.0,0.0,,,27.0,,16.0,1.0,2.0,9.0,1.0,,8.0,1,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,6233,Nahuel Tenaglia,D,6.3,False,False,90.0,0.0,0.0,,,21.0,,16.0,3.0,,5.0,3.0,,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,70476,Moussa Diarra,D,6.2,False,False,90.0,0.0,0.0,,,24.0,,19.0,1.0,,8.0,2.0,,2.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,47309,Ander Guevara,M,6.9,True,False,80.0,0.0,0.0,,,41.0,1.0,33.0,1.0,1.0,4.0,3.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,162686,Antonio Blanco,M,7.2,False,False,90.0,0.0,1.0,1.0,,35.0,1.0,31.0,2.0,2.0,9.0,5.0,3.0,4.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,263812,Luka Romero,M,6.7,False,False,58.0,0.0,0.0,,,12.0,1.0,9.0,,1.0,8.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,104821,Jon Guridi,M,6.7,False,False,68.0,0.0,0.0,1.0,,22.0,,15.0,1.0,,4.0,1.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,51241,Tomás Conechny,M,6.3,False,False,68.0,0.0,0.0,,,13.0,,8.0,2.0,,12.0,4.0,1.0,1.0,1,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,47396,Kike García,F,7.5,False,False,80.0,1.0,0.0,3.0,1.0,12.0,,8.0,1.0,,11.0,3.0,,2.0,0,0,0,0,1,minutos positivos,False,1
+1208501,542,Alaves,162170,Hugo Novoa Ramos,F,6.5,False,True,32.0,0.0,0.0,1.0,,8.0,,7.0,,,4.0,2.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,46933,Luis Rioja,F,6.9,False,True,22.0,0.0,0.0,,,4.0,1.0,4.0,2.0,,5.0,3.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,46740,Stoichkov,F,6.2,False,True,22.0,0.0,0.0,,,7.0,,4.0,1.0,,4.0,1.0,,,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,6085,Carlos Benavídez,M,6.6,False,True,10.0,0.0,0.0,,,5.0,1.0,3.0,,,2.0,,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208501,542,Alaves,104853,Asier Villalibre,F,6.3,False,True,10.0,0.0,0.0,1.0,1.0,3.0,,3.0,,,1.0,,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208497,534,Las Palmas,124,Jasper Cillessen,G,7.0,False,False,90.0,,0.0,,,34.0,,24.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,162026,Marvin Park,D,6.3,False,False,76.0,,0.0,,,17.0,1.0,12.0,,,6.0,1.0,1.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,131535,Alex Suárez,D,6.2,False,False,90.0,,0.0,,,49.0,,44.0,3.0,1.0,8.0,4.0,,1.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,162475,Mika Mármol,D,6.7,False,False,90.0,,0.0,1.0,,59.0,1.0,52.0,1.0,,3.0,1.0,,1.0,1,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,47052,Álex Muñoz,D,7.6,False,False,69.0,,0.0,1.0,,28.0,3.0,20.0,5.0,2.0,14.0,9.0,2.0,3.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,21709,Enzo Loiodice,M,6.9,False,False,69.0,,0.0,,,43.0,2.0,35.0,1.0,1.0,3.0,1.0,,,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,70315,Kirian Rodríguez,M,7.3,True,False,90.0,,0.0,1.0,,77.0,,65.0,1.0,,4.0,3.0,1.0,,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,2671,Jaime Mata,M,6.7,False,False,68.0,,0.0,1.0,,10.0,,6.0,1.0,1.0,7.0,3.0,1.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,46860,Javier Muñoz,M,7.2,False,False,90.0,,1.0,1.0,,35.0,4.0,27.0,1.0,1.0,7.0,3.0,2.0,,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,182519,Alberto Moleiro,M,6.7,False,False,87.0,,0.0,4.0,3.0,16.0,1.0,15.0,,,11.0,2.0,,1.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,19337,Oliver McBurnie,F,6.9,False,False,87.0,,0.0,1.0,1.0,16.0,1.0,11.0,1.0,1.0,16.0,8.0,2.0,1.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,47324,Sandro Ramírez,F,7.5,False,True,22.0,1.0,0.0,1.0,1.0,4.0,,3.0,1.0,2.0,4.0,3.0,2.0,,0,0,0,0,1,minutos positivos,False,1
+1208497,534,Las Palmas,44811,Scott McKenna,D,6.3,False,True,21.0,,0.0,,,15.0,,13.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,122230,Manuel Fuster,M,6.7,False,True,21.0,,0.0,,,14.0,1.0,10.0,1.0,,7.0,3.0,1.0,1.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,46854,Viti Rozada,M,6.3,False,True,14.0,,0.0,,,6.0,,5.0,,,4.0,2.0,1.0,1.0,1,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,453885,Aboubacar Bassinga,M,6.5,False,True,11.0,,0.0,,,4.0,,2.0,,,2.0,,,1.0,0,0,0,0,1,minutos positivos,False,
+1208497,534,Las Palmas,47393,Marc Cardona,F,6.3,False,True,11.0,,0.0,,,3.0,,1.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,19172,Ørjan Nyland,G,6.7,False,False,90.0,,0.0,,,43.0,,22.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,195923,José Ángel Carmona,D,7.3,False,False,90.0,,0.0,1.0,,52.0,,42.0,4.0,2.0,12.0,9.0,4.0,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,133110,Tanguy Nianzou,D,7.2,False,False,90.0,,0.0,2.0,,60.0,,56.0,1.0,1.0,12.0,9.0,1.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,1489,Nemanja Gudelj,D,7.0,False,False,90.0,,0.0,1.0,,53.0,,51.0,1.0,2.0,8.0,5.0,1.0,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,47329,Adrià Pedrosa,D,6.9,False,False,90.0,,0.0,1.0,,33.0,1.0,26.0,,,7.0,4.0,2.0,2.0,1,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,21004,Lucien Agoumé,M,7.0,False,False,90.0,,0.0,,,54.0,,39.0,3.0,1.0,9.0,6.0,,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,957,Djibril Sow,M,7.2,False,False,90.0,,0.0,2.0,2.0,41.0,2.0,38.0,2.0,2.0,6.0,2.0,,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,1911,Lucas Ocampos,M,7.0,True,False,90.0,,0.0,3.0,2.0,48.0,2.0,35.0,1.0,,15.0,6.0,1.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,182772,Juanlu Sánchez,M,7.5,False,False,83.0,1.0,0.0,2.0,1.0,26.0,4.0,23.0,1.0,2.0,5.0,1.0,,1.0,1,0,0,0,1,minutos positivos,False,1
+1208497,536,Sevilla,25458,Dodi Lukebakio,M,6.7,False,False,74.0,,0.0,2.0,,15.0,2.0,14.0,,,10.0,4.0,2.0,3.0,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,185398,Isaac Romero,F,7.3,False,False,83.0,,1.0,1.0,,18.0,1.0,15.0,,,9.0,6.0,2.0,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,2054,Jesús Navas,D,7.3,False,True,16.0,,0.0,,,16.0,3.0,15.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,297311,Kike Salas,D,6.7,False,True,15.0,,0.0,,,15.0,,12.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208497,536,Sevilla,162126,Peque Fernández,F,6.7,False,True,15.0,,0.0,,,7.0,,5.0,,,3.0,1.0,,1.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,46646,Sergio Herrera,G,6.9,True,False,90.0,,0.0,,,16.0,,12.0,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,182181,Jesús Areso,D,6.2,False,False,90.0,,0.0,,,30.0,1.0,25.0,1.0,,10.0,1.0,,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,47533,Alejandro Catena,D,7.2,False,False,90.0,,0.0,2.0,1.0,51.0,,37.0,,,9.0,6.0,,1.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,182592,Jorge Herrando,D,6.6,False,False,90.0,,0.0,1.0,1.0,39.0,,24.0,,,4.0,3.0,,1.0,1,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,181259,Abel Bretones,D,6.9,False,False,60.0,,0.0,,,26.0,3.0,19.0,3.0,,7.0,4.0,1.0,1.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,182621,Iker Muñoz,M,6.7,False,False,45.0,,0.0,,,28.0,,19.0,,,4.0,3.0,1.0,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,1825,Lucas Torró,M,6.9,False,False,90.0,,0.0,,,63.0,,47.0,3.0,2.0,18.0,10.0,2.0,4.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,47574,Moi Gómez,M,6.9,False,False,60.0,,0.0,,,44.0,2.0,39.0,2.0,,8.0,3.0,,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,46658,Rubén García,F,7.3,False,False,78.0,,0.0,3.0,1.0,35.0,2.0,30.0,,1.0,13.0,6.0,3.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,46746,Ante Budimir,F,7.3,False,False,90.0,,0.0,1.0,1.0,25.0,,15.0,2.0,,18.0,12.0,1.0,2.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,67939,Aimar Oroz,F,7.2,False,False,89.0,,0.0,2.0,1.0,41.0,1.0,37.0,2.0,2.0,12.0,6.0,1.0,1.0,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,46662,Jon Moncayola,M,7.2,False,True,45.0,,0.0,1.0,,22.0,2.0,16.0,,,2.0,,,,1,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,46967,Juan Cruz,D,6.7,False,True,30.0,,0.0,,,18.0,,16.0,1.0,,3.0,1.0,,2.0,1,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,286639,Bryan Zaragoza,F,7.2,False,True,30.0,,0.0,1.0,1.0,13.0,1.0,9.0,1.0,,8.0,5.0,2.0,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,47391,Rubén Peña,D,6.6,False,True,12.0,,0.0,,,5.0,1.0,2.0,,,1.0,1.0,1.0,,0,0,0,0,1,minutos positivos,False,
+1208502,727,Osasuna,146751,Raúl García de Haro,F,,False,True,1.0,,0.0,,,,,,,,,,,,0,0,0,0,1,minutos positivos,False,
+1208502,537,Leganes,2036,Juan Soriano,G,7.2,False,False,90.0,0.0,0.0,,,32.0,,11.0,,,,,,,1,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,21701,Valentin Rosier,D,6.3,False,False,90.0,0.0,0.0,,,28.0,,17.0,4.0,2.0,17.0,6.0,1.0,4.0,1,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,131492,Aritz Arambarri,D,6.9,False,False,88.0,0.0,0.0,,,32.0,,22.0,1.0,2.0,10.0,5.0,,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,123047,Sergio González,D,6.7,True,False,90.0,0.0,0.0,,,30.0,,23.0,,1.0,7.0,1.0,,1.0,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,46849,Javier Hernández,D,7.9,False,False,90.0,0.0,1.0,2.0,1.0,25.0,3.0,20.0,2.0,1.0,12.0,5.0,1.0,4.0,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,47361,Darko Brašanac,M,6.3,False,False,88.0,0.0,0.0,1.0,1.0,29.0,,17.0,2.0,1.0,11.0,6.0,,2.0,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,41976,Yvan Neyou,M,6.9,False,False,90.0,0.0,0.0,1.0,,37.0,,23.0,3.0,1.0,10.0,6.0,1.0,1.0,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,185202,Juan Cruz,M,7.5,False,False,63.0,1.0,0.0,1.0,1.0,16.0,2.0,10.0,,,8.0,3.0,1.0,,0,0,0,0,1,minutos positivos,False,1
+1208502,537,Leganes,302051,Seydouba Cisse,M,6.9,False,False,73.0,0.0,0.0,,,32.0,,27.0,,,4.0,3.0,,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,129657,Enric Franquesa,M,7.0,False,False,90.0,0.0,0.0,,,15.0,,9.0,5.0,,12.0,9.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,47494,Miguel de la Fuente,F,6.2,False,False,88.0,0.0,0.0,1.0,1.0,9.0,,3.0,,,12.0,5.0,5.0,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,1708,Dani Raba,F,6.6,False,True,27.0,0.0,0.0,,,9.0,1.0,6.0,1.0,1.0,6.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,5974,Julián Chicco,M,6.7,False,True,17.0,0.0,0.0,,,6.0,,4.0,2.0,,5.0,3.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,2433,Renato Tapia,M,,False,True,2.0,0.0,0.0,,,1.0,,,,,1.0,1.0,1.0,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,184481,Diego Garcia,F,,False,True,2.0,0.0,0.0,,,,,,,,1.0,,,,0,0,0,0,1,minutos positivos,True,0
+1208502,537,Leganes,47321,Roberto López,M,,False,True,2.0,0.0,0.0,,,2.0,,1.0,,,1.0,,,,0,0,0,0,1,minutos positivos,True,0
